@@ -47,6 +47,8 @@ button.copy.ok{background:var(--ok);border-color:var(--ok)}
 pre{white-space:pre-wrap;font:14px/1.5 Heebo,system-ui,sans-serif;background:var(--bg);border-radius:10px;padding:10px;margin:6px 0 0;max-height:calc(6em + 20px);overflow:hidden;position:relative}
 pre.open{max-height:none}
 .more{background:none;border:0;color:var(--brand);padding:4px 0;font-size:14px}
+ol.steps{margin:0 0 8px;padding-inline-start:22px;font-size:15px}
+ol.steps li{margin:4px 0}
 label.mark{display:flex;gap:8px;align-items:center;margin-top:14px;font-weight:600}
 label.mark input{width:22px;height:22px}
 @media (prefers-color-scheme:dark){
@@ -113,6 +115,11 @@ function render(posts){
       p.images.forEach((src, i) => g.append(el('a', {href: src, target:'_blank'}, el('img', {src, alt:`שקף ${i+1}`, loading:'lazy'}), el('span', {}, String(i+1)))));
       card.append(g);
     }
+    if (p.cover && !p.video) {
+      card.append(el('p', {class:'hint'}, p.coverHint || 'השער'),
+        el('div', {class:'media'}, el('a', {href:p.cover, target:'_blank'}, el('img', {class:'cover', src:p.cover, alt:'שער'})),
+          el('div', {class:'links'}, el('a', {class:'btn', href:p.cover, target:'_blank'}, 'פתיחת השער לשמירה'))));
+    }
     if (p.video) {
       const v = el('video', {src: p.video, controls:'', playsinline:'', preload:'metadata'});
       if (p.cover) v.setAttribute('poster', p.cover);
@@ -127,7 +134,9 @@ function render(posts){
       if (n.video) {
         box.append(el('div', {class:'row'}, el('a', {class:'btn', href:n.video, target:'_blank'}, 'פתיחת הסרטון לשמירה')));
       }
+      if (n.steps) box.append(el('ol', {class:'steps'}, ...n.steps.map(t => el('li', {}, t))));
       const row = el('div', {class:'row'});
+      for (const c of n.copies || []) row.append(copyBtn(c.text, c.label));
       if (n.title) row.append(copyBtn(n.title, 'העתקת כותרת'));
       if (n.caption) row.append(copyBtn(n.caption, 'העתקת כיתוב'));
       box.append(row);
