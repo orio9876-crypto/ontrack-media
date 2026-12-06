@@ -100,8 +100,8 @@ function render(posts){
   posts.sort((a,b) => (a.date + a.time).localeCompare(b.date + b.time));
   for (const p of posts) {
     const doneKey = 'done:' + p.id;
-    const isDone = p.status === 'done' || store(doneKey) === '1';
-    const badgeTxt = p.status === 'failed' ? 'לא עלה' : (isDone ? 'הועלה' : 'להעלאה');
+    const isDone = p.status === 'done' || p.status === 'scheduled' || store(doneKey) === '1';
+    const badgeTxt = p.status === 'scheduled' ? 'מתוזמן' : (isDone ? 'הועלה' : (p.status === 'failed' ? 'לא עלה' : 'להעלאה'));
     const card = el('section', {class:'post' + (isDone ? ' done' : '')},
       el('div', {class:'when'}, el('span', {}, `יום ${p.day} ${fmtDate(p.date)} · ${p.time}`),
         el('span', {class:'badge ' + (isDone ? 'done' : (p.status === 'failed' ? 'failed' : ''))}, badgeTxt)),
@@ -139,7 +139,7 @@ function render(posts){
       }
       card.append(box);
     }
-    if (p.status !== 'done') {
+    if (p.status !== 'done' && p.status !== 'scheduled') {
       const cb = el('input', {type:'checkbox'}); cb.checked = isDone;
       cb.onchange = () => { store(doneKey, cb.checked ? '1' : '0'); render(posts); };
       card.append(el('label', {class:'mark'}, cb, 'סימנתי שהעליתי'));
