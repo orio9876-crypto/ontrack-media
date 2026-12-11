@@ -1,6 +1,7 @@
 {
   "date": "2026-12-11",
   "scoreMax": 5,
+  "gptCatalogUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/catalog.txt",
   "hero": "td-home",
   "sourceNote": "צילומי המערכת והקלטות הניווט נעשו ב־11 בדצמבר 2026. שמות, פרטי חשבון ונתונים אישיים הוסתרו או הוחלפו בתצוגה לצורך השיתוף. איורי טראקי ודוגמאות המסומנות כהדגמה מהאתר מגיעים מהאתר הרשמי. הדירוג בכל אזור משקלל קריאות, קומפוזיציה והתאמה לשיווק.",
   "items": [
@@ -24,6 +25,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -44,6 +46,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home-week.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -65,6 +68,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home-layout.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -86,6 +90,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-month.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -107,6 +112,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-week.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -128,6 +134,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-filter.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -150,6 +157,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-new.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -170,6 +178,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-types.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -191,6 +200,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-day.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -211,6 +221,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-hours.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -234,6 +245,7 @@
       "width": 1440,
       "height": 1060,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tour-calendar.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -255,6 +267,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/students.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -276,6 +289,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-profile.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -297,6 +311,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-lessons.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -318,6 +333,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-add.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -338,6 +354,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-grades.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -361,6 +378,7 @@
       "width": 1440,
       "height": 1060,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tour-student-profile.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -381,6 +399,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-students.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -401,6 +420,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-stats.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -422,6 +442,7 @@
       "width": 3200,
       "height": 1732,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-question.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -443,6 +464,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-bank.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -464,6 +486,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/classes.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -485,6 +508,7 @@
       "width": 3200,
       "height": 1732,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/class-overview.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -505,6 +529,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/class-new.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -526,6 +551,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tasks.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -546,6 +572,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/task-new.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -567,6 +594,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/payments.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -587,6 +615,7 @@
       "width": 3200,
       "height": 1732,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/payments-open.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -608,6 +637,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/reports-activity.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -630,6 +660,7 @@
       "width": 3200,
       "height": 1732,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/reports-month.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -650,6 +681,7 @@
       "width": 3200,
       "height": 1732,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/reports-year.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -671,6 +703,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/messages.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -692,6 +725,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/quiz.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -713,6 +747,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/quiz-cards.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -733,6 +768,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/quiz-setup.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -754,6 +790,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tracki.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -774,6 +811,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tracki-menu.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -795,6 +833,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tracki-builder.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -818,6 +857,7 @@
       "width": 1440,
       "height": 1060,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tour-tracki.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -839,6 +879,7 @@
       "width": 3200,
       "height": 1732,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home-badges.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -860,6 +901,7 @@
       "width": 3200,
       "height": 1732,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/settings-worlds.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -880,6 +922,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/settings-support.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -901,6 +944,7 @@
       "width": 2520,
       "height": 1680,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tools.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -923,7 +967,8 @@
       "sourcePage": "https://ontrackapp.co.il/",
       "width": 1280,
       "height": 720,
-      "origin": "published-demo"
+      "origin": "published-demo",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/quiz-question.webp"
     },
     {
       "id": "published-quiz-results",
@@ -945,7 +990,8 @@
       "sourcePage": "https://ontrackapp.co.il/",
       "width": 1280,
       "height": 720,
-      "origin": "published-demo"
+      "origin": "published-demo",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/quiz-results.webp"
     },
     {
       "id": "published-gift-teacher",
@@ -967,7 +1013,8 @@
       "sourcePage": "https://ontrackapp.co.il/",
       "width": 576,
       "height": 950,
-      "origin": "published-demo"
+      "origin": "published-demo",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/gift-teacher.webp"
     },
     {
       "id": "tm-home",
@@ -988,6 +1035,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/home.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1008,6 +1056,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/achieve-home.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1029,6 +1078,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/week.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1050,6 +1100,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/workbench.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1071,6 +1122,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/calendar.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1091,6 +1143,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/calendar-month.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1112,6 +1165,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/cal-filter.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1133,6 +1187,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/lesson-new.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1154,6 +1209,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/hours.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1175,6 +1231,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/roster.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1196,6 +1253,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/student-profile.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1216,6 +1274,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/student-new.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1237,6 +1296,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/question-bank.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1258,6 +1318,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/practice-topics.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1278,6 +1339,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/question-preview.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1299,6 +1361,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/individual.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1320,6 +1383,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/classes.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1341,6 +1405,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/tasks.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1362,6 +1427,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/payments.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1383,6 +1449,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/trend.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1404,6 +1471,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/heat.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1425,6 +1493,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/subjects.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1446,6 +1515,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/report.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1466,6 +1536,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/insights.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1490,6 +1561,7 @@
       "width": 824,
       "height": 1920,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/howto-report.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1511,6 +1583,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/inbox.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1532,6 +1605,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/onquiz.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1554,6 +1628,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/quiz-builder.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1577,6 +1652,7 @@
       "width": 824,
       "height": 1920,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/howto-quiz.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1598,6 +1674,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/assistant.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1619,6 +1696,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/worlds.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1640,6 +1718,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/badges.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1661,6 +1740,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/profile.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1684,6 +1764,7 @@
       "width": 824,
       "height": 1920,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/howto-badges.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1705,6 +1786,7 @@
       "width": 1030,
       "height": 2225,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/tools.png",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1726,6 +1808,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-home.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1747,6 +1830,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-month.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1768,6 +1852,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-booking.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1789,6 +1874,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-week.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1810,6 +1896,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-date.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1833,6 +1920,7 @@
       "width": 1440,
       "height": 972,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-guide-calendar.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1854,6 +1942,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-lessons.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1875,6 +1964,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-homework.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1896,6 +1986,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-past.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1917,6 +2008,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-materials.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1938,6 +2030,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-learning.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1959,6 +2052,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-messages.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -1980,6 +2074,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-quiz.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2001,6 +2096,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-assistant.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2023,6 +2119,7 @@
       "width": 1440,
       "height": 972,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-guide-tracki.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2044,6 +2141,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-world.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2065,6 +2163,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-map.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2086,6 +2185,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-creatures.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2107,6 +2207,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-overview.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2128,6 +2229,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-book.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2149,6 +2251,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-badge-detail.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2172,6 +2275,7 @@
       "width": 1440,
       "height": 972,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-guide-badges.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2193,6 +2297,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-profile.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2214,6 +2319,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-backgrounds.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2235,6 +2341,7 @@
       "width": 2880,
       "height": 1800,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-notifications.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2257,7 +2364,8 @@
       "sourcePage": "https://ontrackapp.co.il/",
       "width": 1366,
       "height": 768,
-      "origin": "published-demo"
+      "origin": "published-demo",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/student-game-desktop.webp"
     },
     {
       "sector": "דף הבית",
@@ -2278,6 +2386,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-home.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2299,6 +2408,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-month.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2320,6 +2430,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-booking.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2341,6 +2452,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-week.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2362,6 +2474,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-date.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2385,6 +2498,7 @@
       "width": 780,
       "height": 1778,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-guide-calendar.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2406,6 +2520,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-lessons.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2427,6 +2542,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-homework.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2448,6 +2564,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-past.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2469,6 +2586,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-materials.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2490,6 +2608,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-learning.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2511,6 +2630,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-messages.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2532,6 +2652,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-quiz.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2553,6 +2674,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-assistant.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2575,6 +2697,7 @@
       "width": 780,
       "height": 1778,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-guide-tracki.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2596,6 +2719,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-world.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2617,6 +2741,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-map.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2638,6 +2763,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-creatures.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2659,6 +2785,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-overview.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2680,6 +2807,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-book.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2701,6 +2829,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-badge-detail.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2724,6 +2853,7 @@
       "width": 780,
       "height": 1778,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-guide-badges.mp4",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2745,6 +2875,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-profile.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2766,6 +2897,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-backgrounds.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2787,6 +2919,7 @@
       "width": 1170,
       "height": 2532,
       "origin": "live-capture",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-notifications.webp",
       "capturedAt": "2026-12-11"
     },
     {
@@ -2809,7 +2942,8 @@
       "sourcePage": "https://ontrackapp.co.il/",
       "width": 375,
       "height": 812,
-      "origin": "published-demo"
+      "origin": "published-demo",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/quiz-phone.webp"
     },
     {
       "id": "published-duel-arena",
@@ -2831,7 +2965,8 @@
       "sourcePage": "https://ontrackapp.co.il/",
       "width": 430,
       "height": 932,
-      "origin": "published-demo"
+      "origin": "published-demo",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/duel-arena.webp"
     },
     {
       "id": "published-duel-results",
@@ -2853,7 +2988,8 @@
       "sourcePage": "https://ontrackapp.co.il/",
       "width": 430,
       "height": 932,
-      "origin": "published-demo"
+      "origin": "published-demo",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/duel-results.webp"
     },
     {
       "id": "brand-wave",
@@ -2874,7 +3010,8 @@
       "width": 360,
       "height": 360,
       "sourcePage": "https://ontrackapp.co.il/",
-      "origin": "official-artwork"
+      "origin": "official-artwork",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/wave.webp"
     },
     {
       "id": "brand-thinking",
@@ -2895,7 +3032,8 @@
       "width": 320,
       "height": 320,
       "sourcePage": "https://ontrackapp.co.il/",
-      "origin": "official-artwork"
+      "origin": "official-artwork",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/thinking.webp"
     },
     {
       "id": "brand-listening",
@@ -2916,7 +3054,8 @@
       "width": 320,
       "height": 320,
       "sourcePage": "https://ontrackapp.co.il/",
-      "origin": "official-artwork"
+      "origin": "official-artwork",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/listening.webp"
     },
     {
       "id": "brand-star",
@@ -2937,7 +3076,8 @@
       "width": 300,
       "height": 300,
       "sourcePage": "https://ontrackapp.co.il/",
-      "origin": "official-artwork"
+      "origin": "official-artwork",
+      "gptUrl": "https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/star.webp"
     }
   ]
 }

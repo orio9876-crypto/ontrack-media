@@ -98,7 +98,7 @@
     const features = [...card.querySelectorAll(".features li")].map(li => li.textContent);
     const marketing = card.querySelector(".marketing")?.textContent;
     const rank = card.querySelector(".rating")?.textContent;
-    const src = card.querySelector(".download").href;
+    const src = card.dataset.gptSource || card.querySelector(".download").href;
     const contents = [
       "OnTrack | " + card.dataset.context + " | " + title,
       card.querySelector(".description").textContent,

@@ -18,7 +18,7 @@
 
 דירוג חזותי 5/5. כרטיס השיעור המרכזי ואיורי טראקי יוצרים מוקד ברור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/home.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home.png)
 
 #### תכנון השבוע
 
@@ -28,7 +28,7 @@
 
 דירוג חזותי 4/5. לשוניות ברורות והקשר בין תכנון הנתונים לכרטיס השבוע.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/home-week.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home-week.png)
 
 #### התאמת מסך הבית
 
@@ -38,7 +38,7 @@
 
 דירוג חזותי 4/5. מציג אפשרויות התאמה בתוך ההקשר של דף הבית.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/home-layout.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home-layout.png)
 
 ### יומן ותיאום שיעורים
 
@@ -50,7 +50,7 @@
 
 דירוג חזותי 5/5. קצב אחיד של תאים ונגיעות צבע בכל תאריך יוצרים תמונה שיווקית קריאה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/calendar-month.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-month.png)
 
 #### מבט שבועי על היומן
 
@@ -60,7 +60,7 @@
 
 דירוג חזותי 4/5. רשת השעות והצבעים מאפשרת להבין את מבנה השבוע במבט אחד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/calendar-week.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-week.png)
 
 #### סינון היומן
 
@@ -70,7 +70,7 @@
 
 דירוג חזותי 4/5. הקשר ברור בין הפקדים ובין היומן שמתחתם.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/calendar-filter.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-filter.png)
 
 #### תיאום שיעור חדש
 
@@ -80,7 +80,7 @@
 
 דירוג חזותי 4/5. השדות החיוניים מופיעים בסדר עבודה ברור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/calendar-new.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-new.png)
 
 #### בחירת סוג השיעור
 
@@ -90,7 +90,7 @@
 
 דירוג חזותי 4/5. ממחיש היכן עוברים בין סוגי אירועים בלי לאבד את ההקשר של הטופס.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/calendar-types.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-types.png)
 
 #### סדר היום
 
@@ -100,7 +100,7 @@
 
 דירוג חזותי 3/5. פשוט ללימוד, עם ציר זמן אחד שקל לעקוב אחריו.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/calendar-day.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-day.png)
 
 #### שעות הפעילות ביומן
 
@@ -110,7 +110,7 @@
 
 דירוג חזותי 3/5. מתאים להסבר ממוקד על התאמת הזמינות.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/calendar-hours.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/calendar-hours.png)
 
 #### איך מתאמים שיעור ביומן
 
@@ -120,7 +120,7 @@
 
 דירוג חזותי 5/5. שלושה צעדי ניווט וטופס סיום מסבירים את רצף הפעולות.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tour-calendar.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tour-calendar.mp4)
 
 ### תלמידים ומעקב לימודי
 
@@ -132,7 +132,7 @@
 
 דירוג חזותי 5/5. אווטרים וכרטיסים אחידים מבחינים בין התלמידים בקלות.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/students.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/students.png)
 
 #### סקירת תלמיד
 
@@ -142,7 +142,7 @@
 
 דירוג חזותי 4/5. הסיכומים והקיצורים מחברים בין נתון לבין הפעולה הבאה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/student-profile.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-profile.png)
 
 #### שיעורים בכרטיס תלמיד
 
@@ -152,7 +152,7 @@
 
 דירוג חזותי 4/5. התצוגה מחברת בין כרטיס התלמיד לעבודה השוטפת ביומן.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/student-lessons.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-lessons.png)
 
 #### פתיחת כרטיס תלמיד
 
@@ -162,7 +162,7 @@
 
 דירוג חזותי 4/5. שדות הטופס מאורגנים לפי סוג המידע ומבהירים את רצף הקליטה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/student-add.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-add.png)
 
 #### ציונים והתקדמות
 
@@ -172,7 +172,7 @@
 
 דירוג חזותי 3/5. מסך ייעודי שקל לזהות לפי הלשונית הפעילה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/student-grades.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/student-grades.png)
 
 #### איך קוראים כרטיס תלמיד
 
@@ -182,7 +182,7 @@
 
 דירוג חזותי 5/5. רצף קצר מחבר בין פעולות הניווט לבין הגרף הסופי.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tour-student-profile.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tour-student-profile.mp4)
 
 ### תרגולים ומבחנים
 
@@ -194,7 +194,7 @@
 
 דירוג חזותי 4/5. ממחיש כיצד סביבת התרגול עוברת מהכיתה לתלמיד הבודד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/practice-students.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-students.png)
 
 #### מעקב הגשה בכיתה
 
@@ -204,7 +204,7 @@
 
 דירוג חזותי 4/5. כותרות ומסננים מפרידים בין בחירת היקף לבין נתוני הלמידה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/practice-stats.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-stats.png)
 
 #### עיון בשאלה ממאגר טראקי
 
@@ -214,7 +214,7 @@
 
 דירוג חזותי 4/5. הפירוט לצד המאגר נותן הקשר ברור לבחירת תוכן לימודי.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/practice-question.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-question.png)
 
 #### מאגר השאלות של טראקי
 
@@ -224,7 +224,7 @@
 
 דירוג חזותי 3/5. המסננים ומספר השאלות קריאים, והפירוט נפתח לאחר בחירה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/practice-bank.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/practice-bank.png)
 
 ### כיתות וקבוצות
 
@@ -236,7 +236,7 @@
 
 דירוג חזותי 4/5. קיצורי הפעולה מרוכזים לצד כרטיס כיתה אחד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/classes.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/classes.png)
 
 #### הפעילויות של הכיתה
 
@@ -246,7 +246,7 @@
 
 דירוג חזותי 4/5. מבנה הכרטיס מציג רצף עבודה ברור מניהול הפעילויות ועד לתוצאות.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/class-overview.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/class-overview.png)
 
 #### יצירת כיתה
 
@@ -256,7 +256,7 @@
 
 דירוג חזותי 3/5. מתאים להדרכה תפעולית על מילוי טופס.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/class-new.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/class-new.png)
 
 ### משימות
 
@@ -268,7 +268,7 @@
 
 דירוג חזותי 4/5. תגי הצבע והחלוקה בין משימות אישיות לתזכורות מקלים על הסריקה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tasks.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tasks.png)
 
 #### הוספת משימה
 
@@ -278,7 +278,7 @@
 
 דירוג חזותי 4/5. נותן דוגמה נקייה למבנה של משימה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/task-new.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/task-new.png)
 
 ### תשלומים ויתרות
 
@@ -290,7 +290,7 @@
 
 דירוג חזותי 5/5. מדדי הכספים והתרשים מציגים סיפור ברור על תמונת הגבייה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/payments.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/payments.png)
 
 #### חובות פתוחים
 
@@ -300,7 +300,7 @@
 
 דירוג חזותי 4/5. המעבר ממבט כולל לפירוט הרשומות ברור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/payments-open.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/payments-open.png)
 
 ### דוחות ותובנות
 
@@ -312,7 +312,7 @@
 
 דירוג חזותי 5/5. התאים הצבעוניים מנגישים את דפוסי הפעילות בלי צורך לקרוא רשימת שיעורים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/reports-activity.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/reports-activity.png)
 
 #### דוח חודשי למורה
 
@@ -322,7 +322,7 @@
 
 דירוג חזותי 5/5. כרטיסי המדד והתרשים מסבירים גם את הסיכום וגם את המגמה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/reports-month.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/reports-month.png)
 
 #### תמונה שנתית
 
@@ -332,7 +332,7 @@
 
 דירוג חזותי 4/5. כותרת התקופה והנתונים השנתיים משמשים רקע טוב להשוואה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/reports-year.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/reports-year.png)
 
 ### הודעות והתראות
 
@@ -344,7 +344,7 @@
 
 דירוג חזותי 3/5. מבנה התיבה מדגים את מיקום החיפוש והשיחות.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/messages.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/messages.png)
 
 ### OnQuiz ומשחקי למידה
 
@@ -356,7 +356,7 @@
 
 דירוג חזותי 5/5. האיור המרכזי ותבניות המשחק הצבעוניות מבליטים את הצד המשחקי של המוצר.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/quiz.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/quiz.png)
 
 #### תבניות המשחק
 
@@ -366,7 +366,7 @@
 
 דירוג חזותי 5/5. איור ייחודי לכל תבנית יוצר השוואה חזותית ברורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/quiz-cards.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/quiz-cards.png)
 
 #### הכנת משחק
 
@@ -376,7 +376,7 @@
 
 דירוג חזותי 4/5. טופס ההכנה מקשר בין תבנית המשחק לפעולות המורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/quiz-setup.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/quiz-setup.png)
 
 ### טראקי
 
@@ -388,7 +388,7 @@
 
 דירוג חזותי 5/5. הדמות מופיעה לצד הצעות קונקרטיות שמסבירות מיד את תפקיד העוזר.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tracki.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tracki.png)
 
 #### אפשרויות נוספות עם טראקי
 
@@ -398,7 +398,7 @@
 
 דירוג חזותי 4/5. המיקום של התפריט מעל מקום ההקלדה ברור ומקל על הדרכה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tracki-menu.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tracki-menu.png)
 
 #### בניית תרגול בשיחה עם טראקי
 
@@ -408,7 +408,7 @@
 
 דירוג חזותי 4/5. מסלול של הכנת פעילות ממחיש שימוש בעוזר בתוך עבודת ההוראה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tracki-builder.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tracki-builder.png)
 
 #### איך פותחים את טראקי ומשתמשים בתפריט
 
@@ -418,7 +418,7 @@
 
 דירוג חזותי 5/5. הסימון החזותי מחבר בין הדמות, חלון השיחה והתפריט.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tour-tracki.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tour-tracki.mp4)
 
 ### פרופיל והגדרות
 
@@ -430,7 +430,7 @@
 
 דירוג חזותי 5/5. התגים הצבעוניים והיעד הבא מוסברים באיור ובמספרים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/home-badges.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/home-badges.png)
 
 #### ההתקדמות לעולם הבא
 
@@ -440,7 +440,7 @@
 
 דירוג חזותי 4/5. היעד הנעול ותנאי ההתקדמות מוצגים יחד בכרטיס בהיר.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/settings-worlds.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/settings-worlds.png)
 
 #### פידבק ותמיכה
 
@@ -450,7 +450,7 @@
 
 דירוג חזותי 3/5. צעד שימושי למורה המחפש תמיכה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/settings-support.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/settings-support.png)
 
 ### כלים
 
@@ -462,7 +462,7 @@
 
 דירוג חזותי 4/5. רשת האייקונים מבהירה את היקף הכלים הזמינים למורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-desktop/tools.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-desktop/tools.png)
 
 ### OnQuiz · הדגמה מהאתר
 
@@ -474,7 +474,7 @@
 
 דירוג חזותי 5/5. לוח המשחק והשעון ממחישים מיד כיצד נראית שאלה בזמן אמת.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/demos/quiz-question.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/quiz-question.webp)
 
 #### חשיפת הפתרון בכיתה
 
@@ -484,7 +484,7 @@
 
 דירוג חזותי 4/5. ההדגשה החזותית של הפתרון מתאימה להסבר השלבים במשחק.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/demos/quiz-results.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/quiz-results.webp)
 
 ### מתנות · הדגמה מהאתר
 
@@ -496,7 +496,7 @@
 
 דירוג חזותי 5/5. היצור הנבחר והרשת המאוירת מדגימים את פעולת ההענקה בתמונה אחת.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/demos/gift-teacher.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/gift-teacher.webp)
 
 ## מורה / טלפון
 
@@ -512,7 +512,7 @@
 
 דירוג חזותי 4.7/5. ברכה מרכזית וכרטיס שיעור מודגש נותנים נקודת פתיחה ברורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/home.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/home.png)
 
 #### ההישגים בדף הבית
 
@@ -522,7 +522,7 @@
 
 דירוג חזותי 4.7/5. האיור והצבעים בולטים בין כרטיסי הנתונים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/achieve-home.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/achieve-home.png)
 
 #### השבוע במבט אחד
 
@@ -532,7 +532,7 @@
 
 דירוג חזותי 4.5/5. שלושה מספרים ואיקונים ברורים עובדים היטב גם בחיתוך למודעת מובייל.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/week.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/week.png)
 
 #### הכנה לקראת השיעור
 
@@ -542,7 +542,7 @@
 
 דירוג חזותי 4.4/5. לשוניות קצרות ואיור צבעוני מחלקים את מסך הטלפון היטב.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/workbench.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/workbench.png)
 
 ### יומן ותיאום שיעורים
 
@@ -554,7 +554,7 @@
 
 דירוג חזותי 4.3/5. הכפתורים המרוכזים מדגימים פעולה מהירה מהטלפון.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/calendar.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/calendar.png)
 
 #### חודש ביומן ההוראה
 
@@ -564,7 +564,7 @@
 
 דירוג חזותי 4.2/5. רשת החודש מציגה את צפיפות השיעורים. שמות ארוכים נחתכים ברוחב הטלפון.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/calendar-month.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/calendar-month.png)
 
 #### סינון היומן
 
@@ -574,7 +574,7 @@
 
 דירוג חזותי 4.2/5. התצוגה הממוקדת מתאימה להדרכה על תיאום שיעור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/cal-filter.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/cal-filter.png)
 
 #### קביעת שיעור חדש
 
@@ -584,7 +584,7 @@
 
 דירוג חזותי 4.2/5. התצוגה הממוקדת מתאימה להדרכה על תיאום שיעור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/lesson-new.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/lesson-new.png)
 
 #### הגדרת זמינות ביומן
 
@@ -594,7 +594,7 @@
 
 דירוג חזותי 4.1/5. הפקדים והשדות מוצגים בסדר הפעולה של המורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/hours.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/hours.png)
 
 ### תלמידים ומעקב לימודי
 
@@ -606,7 +606,7 @@
 
 דירוג חזותי 4.5/5. החיפוש והכרטיסים נוחים לקריאה בגודל טלפון.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/roster.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/roster.png)
 
 #### סקירה בכרטיס התלמיד
 
@@ -616,7 +616,7 @@
 
 דירוג חזותי 4.5/5. הלשוניות והקיצורים מציגים את עבודת המורה עם תלמיד אחד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/student-profile.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/student-profile.png)
 
 #### פתיחת כרטיס תלמיד
 
@@ -626,7 +626,7 @@
 
 דירוג חזותי 4.1/5. הטופס מדגים היטב את תחילת התהליך.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/student-new.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/student-new.png)
 
 ### תרגולים ומבחנים
 
@@ -638,7 +638,7 @@
 
 דירוג חזותי 4.5/5. סידור המסננים מתאים להסבר על איתור שאלה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/question-bank.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/question-bank.png)
 
 #### בחירת מקצוע ונושא לתרגול
 
@@ -648,7 +648,7 @@
 
 דירוג חזותי 4.5/5. אוסף הכרטיסים הופך את שלב בחירת הנושא לברור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/practice-topics.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/practice-topics.png)
 
 #### קריאת שאלה במאגר
 
@@ -658,7 +658,7 @@
 
 דירוג חזותי 4.4/5. התצוגה הממוקדת טובה להדרכה על בחירת תוכן.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/question-preview.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/question-preview.png)
 
 #### תרגול לתלמידים בודדים
 
@@ -668,7 +668,7 @@
 
 דירוג חזותי 4.3/5. כרטיסי הבחירה מסבירים את ההבדל בין פעילות כיתתית לאישית.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/individual.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/individual.png)
 
 ### כיתות וקבוצות
 
@@ -680,7 +680,7 @@
 
 דירוג חזותי 4.4/5. הכרטיס מציג כמה פעולות קשורות במשטח אחד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/classes.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/classes.png)
 
 ### משימות
 
@@ -692,7 +692,7 @@
 
 דירוג חזותי 4.1/5. תגי הסטטוס והפעולות על כל משימה בולטים במסך צר.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/tasks.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/tasks.png)
 
 ### תשלומים ויתרות
 
@@ -704,7 +704,7 @@
 
 דירוג חזותי 4.1/5. סדר הפעולות ברור ומדגים את זרימת העבודה של המורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/payments.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/payments.png)
 
 ### דוחות ותובנות
 
@@ -716,7 +716,7 @@
 
 דירוג חזותי 4.8/5. ציר הזמן והעמודות מדגימים היטב את הערך של מסך הדוחות.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/trend.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/trend.png)
 
 #### מפת הפעילות השבועית
 
@@ -726,7 +726,7 @@
 
 דירוג חזותי 4.7/5. הרשת הצבעונית מתאימה לתמונה שמסבירה תובנה במבט אחד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/heat.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/heat.png)
 
 #### התפלגות מקצועות ונוכחות
 
@@ -736,7 +736,7 @@
 
 דירוג חזותי 4.6/5. הסימון הצבעוני מקל להבין את פילוח השיעורים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/subjects.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/subjects.png)
 
 #### דוח חודשי בטלפון
 
@@ -746,7 +746,7 @@
 
 דירוג חזותי 4.5/5. הכותרת הגדולה וכרטיסי המדדים יוצרים מבנה שקל להסביר.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/report.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/report.png)
 
 #### תובנות מתוך הדוח
 
@@ -756,7 +756,7 @@
 
 דירוג חזותי 4.4/5. כל תובנה מקבלת שורה נפרדת עם היררכיה ברורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/insights.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/insights.png)
 
 #### איך קוראים דוח חודשי בטלפון
 
@@ -766,7 +766,7 @@
 
 דירוג חזותי 4.6/5. ההקלטה מציגה את סדר הפעולות עם כתוביות בעברית.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/howto-report.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/howto-report.mp4)
 
 ### הודעות והתראות
 
@@ -778,7 +778,7 @@
 
 דירוג חזותי 4.2/5. שורת החיפוש וכותרות השיחות מדגימות ניווט בתיבה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/inbox.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/inbox.png)
 
 ### OnQuiz ומשחקי למידה
 
@@ -790,7 +790,7 @@
 
 דירוג חזותי 4.9/5. כותרת המשחק והאיור נותנים הקשר מיידי ללמידה דרך משחק.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/onquiz.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/onquiz.png)
 
 #### פתיחת בניית משחק עם טראקי
 
@@ -800,7 +800,7 @@
 
 דירוג חזותי 4.6/5. המעבר מבהיר היכן מתחילים לנסח את בקשת המשחק.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/quiz-builder.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/quiz-builder.png)
 
 #### איך מתחילים לבנות משחק OnQuiz
 
@@ -810,7 +810,7 @@
 
 דירוג חזותי 4.6/5. ההקלטה מציגה את סדר הפעולות עם כתוביות בעברית.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/howto-quiz.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/howto-quiz.mp4)
 
 ### טראקי
 
@@ -822,7 +822,7 @@
 
 דירוג חזותי 4.6/5. טראקי ושדה הכתיבה ממקדים את העין בנקודת הכניסה לשיחה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/assistant.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/assistant.png)
 
 ### פרופיל והגדרות
 
@@ -834,7 +834,7 @@
 
 דירוג חזותי 4.9/5. מפת ההתקדמות היא אחת התמונות הצבעוניות של המורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/worlds.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/worlds.png)
 
 #### ספר התגים של המורה
 
@@ -844,7 +844,7 @@
 
 דירוג חזותי 4.8/5. שורת התגים והאיורים נותנים למסך אופי חזותי מובהק.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/badges.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/badges.png)
 
 #### הפרופיל וההישגים
 
@@ -854,7 +854,7 @@
 
 דירוג חזותי 4.7/5. האיורים, התגים וההיררכיה החזותית מתאימים להצגת חוויית המורה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/profile.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/profile.png)
 
 #### איך עוברים מספר התגים לעולמות
 
@@ -864,7 +864,7 @@
 
 דירוג חזותי 4.6/5. ההקלטה מציגה את סדר הפעולות עם כתוביות בעברית.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/howto-badges.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/howto-badges.mp4)
 
 ### כלים
 
@@ -876,7 +876,7 @@
 
 דירוג חזותי 4.4/5. איקונים ומגירות נושא מתאימים להדרכת התמצאות ראשונה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/teacher-mobile/tools.png)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/teacher-mobile/tools.png)
 
 ## תלמיד / מחשב
 
@@ -890,7 +890,7 @@
 
 דירוג חזותי 5/5. הדמות, התגים והכותרת יוצרים נקודת פתיחה ברורה לקמפיין תלמידים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-home.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-home.webp)
 
 ### יומן
 
@@ -902,7 +902,7 @@
 
 דירוג חזותי 5/5. גריד החודש נותן הקשר מיידי לשיעורים ולמועדים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-month.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-month.webp)
 
 #### בחירת מועד לשיעור
 
@@ -912,7 +912,7 @@
 
 דירוג חזותי 4/5. בוררי התאריך והשעה מסבירים את התהליך גם ללא טקסט נלווה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-booking.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-booking.webp)
 
 #### השבוע שלי
 
@@ -922,7 +922,7 @@
 
 דירוג חזותי 4/5. ציר הזמן מבהיר את הקשר בין כרטיסי הסיכום ללוח השיעורים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-week.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-week.webp)
 
 #### יום לימודים אחד
 
@@ -932,7 +932,7 @@
 
 דירוג חזותי 3/5. עמודת יום בודדת מתאימה להדרכת תלמיד שמתכנן את היום בנייד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-date.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-date.webp)
 
 #### איך עוברים בין שבוע לחודש ביומן
 
@@ -942,7 +942,7 @@
 
 דירוג חזותי 4/5. המעבר בין שתי פריסות ממחיש את הפעולה בתוך כמה שניות.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-guide-calendar.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-guide-calendar.mp4)
 
 ### שיעורים
 
@@ -954,7 +954,7 @@
 
 דירוג חזותי 4/5. הרשומות החוזרות מבהירות במבט מהיר את מבנה יום הלימודים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-lessons.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-lessons.webp)
 
 #### מעקב אחר שיעורי הבית
 
@@ -964,7 +964,7 @@
 
 דירוג חזותי 4/5. המצבים והצבעים מבהירים לתלמיד אילו משימות דורשות התייחסות.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-homework.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-homework.webp)
 
 #### היסטוריית השיעורים
 
@@ -974,7 +974,7 @@
 
 דירוג חזותי 4/5. רשימת המפגשים מתאימה להסבר על איתור שיעור שהסתיים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-past.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-past.webp)
 
 ### סיכומים וחומרי לימוד
 
@@ -986,7 +986,7 @@
 
 דירוג חזותי 4/5. האיור של טראקי מעניק לפעולות היום־יומיות מוקד חזותי מזוהה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-materials.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-materials.webp)
 
 ### משימות עם טראקי
 
@@ -998,7 +998,7 @@
 
 דירוג חזותי 3/5. הכותרת והפעולות מאפשרות לזהות בקלות היכן מחפשים תרגול חדש.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-learning.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-learning.webp)
 
 ### הודעות
 
@@ -1010,7 +1010,7 @@
 
 דירוג חזותי 3/5. ההפרדה בין הרשימה לאזור השיחה נוחה להדגמת הניווט.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-messages.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-messages.webp)
 
 ### OnQuiz
 
@@ -1022,7 +1022,7 @@
 
 דירוג חזותי 4/5. המעבר מקוד החדר להסבר על המשחק הופך את המסך לנכס הדרכה ברור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-quiz.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-quiz.webp)
 
 ### טראקי
 
@@ -1034,7 +1034,7 @@
 
 דירוג חזותי 5/5. פניו של טראקי וההצעות בעברית מדגימות עזרה אישית בתוך המוצר.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-assistant.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-assistant.webp)
 
 #### איך פותחים את טראקי
 
@@ -1044,7 +1044,7 @@
 
 דירוג חזותי 5/5. פני הדמות וההצעות האישיות מקלות לזהות את נקודת הכניסה לשיחה.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-guide-tracki.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-guide-tracki.mp4)
 
 ### עולם היצורים
 
@@ -1056,7 +1056,7 @@
 
 דירוג חזותי 5/5. הדמות הבולטת והרקע העשיר מתאימים לתמונת קמפיין על עולם היצורים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-world.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-world.webp)
 
 #### מפת העולמות
 
@@ -1066,7 +1066,7 @@
 
 דירוג חזותי 5/5. האיים המאוירים מייצרים מסלול קריא ועשיר בפרטים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-map.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-map.webp)
 
 #### האוסף ובנק הרסיסים
 
@@ -1076,7 +1076,7 @@
 
 דירוג חזותי 5/5. הדמויות מופיעות בצבעים שונים ומאפשרות להמחיש את רעיון האוסף.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-creatures.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-creatures.webp)
 
 ### הישגים
 
@@ -1088,7 +1088,7 @@
 
 דירוג חזותי 5/5. התגים הצבעוניים הופכים התקדמות לימודית לסיפור חזותי.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-overview.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-overview.webp)
 
 #### ספר התגים
 
@@ -1098,7 +1098,7 @@
 
 דירוג חזותי 5/5. האיורים והדרגות מספקים שפה צבעונית לתיאור התמדה והצלחה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-book.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-book.webp)
 
 #### מה נדרש כדי לזכות בתג
 
@@ -1108,7 +1108,7 @@
 
 דירוג חזותי 5/5. סמל ההישג המוגדל מבליט את הקשר בין למידה להתמדה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-badge-detail.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-badge-detail.webp)
 
 #### איך מוצאים את ספר התגים
 
@@ -1118,7 +1118,7 @@
 
 דירוג חזותי 5/5. המעבר מהבית לאוסף הצבעוני מתאים להדרכת תלמידים חדשים.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-guide-badges.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-guide-badges.mp4)
 
 ### פרופיל
 
@@ -1130,7 +1130,7 @@
 
 דירוג חזותי 4/5. הכרטיסים מאגדים הישגים בזהות חזותית אחת.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-profile.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-profile.webp)
 
 ### הגדרות
 
@@ -1142,7 +1142,7 @@
 
 דירוג חזותי 4/5. מגוון המראות מסביר התאמה אישית באמצעות רכיבים צבעוניים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-backgrounds.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-backgrounds.webp)
 
 #### תזכורות וחיבור ליומן
 
@@ -1152,7 +1152,7 @@
 
 דירוג חזותי 3/5. הפריסה מחלקת בבירור בין תזכורות לבין חיבור יומן.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-desktop-notifications.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-desktop-notifications.webp)
 
 ### OnQuiz · הדגמה מהאתר
 
@@ -1164,7 +1164,7 @@
 
 דירוג חזותי 4/5. המצב המסומן מאפשר להבדיל בין בחירה בתשובה לשליחתה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/demos/student-game-desktop.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/student-game-desktop.webp)
 
 ## תלמיד / טלפון
 
@@ -1180,7 +1180,7 @@
 
 דירוג חזותי 5/5. הדמות, התגים והכותרת יוצרים נקודת פתיחה ברורה לקמפיין תלמידים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-home.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-home.webp)
 
 ### יומן
 
@@ -1192,7 +1192,7 @@
 
 דירוג חזותי 5/5. גריד החודש נותן הקשר מיידי לשיעורים ולמועדים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-month.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-month.webp)
 
 #### בחירת מועד לשיעור
 
@@ -1202,7 +1202,7 @@
 
 דירוג חזותי 4/5. בוררי התאריך והשעה מסבירים את התהליך גם ללא טקסט נלווה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-booking.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-booking.webp)
 
 #### השבוע שלי
 
@@ -1212,7 +1212,7 @@
 
 דירוג חזותי 4/5. ציר הזמן מבהיר את הקשר בין כרטיסי הסיכום ללוח השיעורים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-week.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-week.webp)
 
 #### יום לימודים אחד
 
@@ -1222,7 +1222,7 @@
 
 דירוג חזותי 3/5. עמודת יום בודדת מתאימה להדרכת תלמיד שמתכנן את היום בנייד.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-date.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-date.webp)
 
 #### איך עוברים בין שבוע לחודש ביומן
 
@@ -1232,7 +1232,7 @@
 
 דירוג חזותי 4/5. המעבר בין שתי פריסות ממחיש את הפעולה בתוך כמה שניות.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-guide-calendar.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-guide-calendar.mp4)
 
 ### שיעורים
 
@@ -1244,7 +1244,7 @@
 
 דירוג חזותי 4/5. הרשומות החוזרות מבהירות במבט מהיר את מבנה יום הלימודים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-lessons.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-lessons.webp)
 
 #### מעקב אחר שיעורי הבית
 
@@ -1254,7 +1254,7 @@
 
 דירוג חזותי 4/5. המצבים והצבעים מבהירים לתלמיד אילו משימות דורשות התייחסות.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-homework.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-homework.webp)
 
 #### היסטוריית השיעורים
 
@@ -1264,7 +1264,7 @@
 
 דירוג חזותי 4/5. רשימת המפגשים מתאימה להסבר על איתור שיעור שהסתיים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-past.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-past.webp)
 
 ### סיכומים וחומרי לימוד
 
@@ -1276,7 +1276,7 @@
 
 דירוג חזותי 4/5. האיור של טראקי מעניק לפעולות היום־יומיות מוקד חזותי מזוהה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-materials.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-materials.webp)
 
 ### משימות עם טראקי
 
@@ -1288,7 +1288,7 @@
 
 דירוג חזותי 3/5. הכותרת והפעולות מאפשרות לזהות בקלות היכן מחפשים תרגול חדש.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-learning.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-learning.webp)
 
 ### הודעות
 
@@ -1300,7 +1300,7 @@
 
 דירוג חזותי 3/5. ההפרדה בין הרשימה לאזור השיחה נוחה להדגמת הניווט.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-messages.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-messages.webp)
 
 ### OnQuiz
 
@@ -1312,7 +1312,7 @@
 
 דירוג חזותי 4/5. המעבר מקוד החדר להסבר על המשחק הופך את המסך לנכס הדרכה ברור.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-quiz.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-quiz.webp)
 
 ### טראקי
 
@@ -1324,7 +1324,7 @@
 
 דירוג חזותי 5/5. פניו של טראקי וההצעות בעברית מדגימות עזרה אישית בתוך המוצר.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-assistant.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-assistant.webp)
 
 #### איך פותחים את טראקי
 
@@ -1334,7 +1334,7 @@
 
 דירוג חזותי 5/5. פני הדמות וההצעות האישיות מקלות לזהות את נקודת הכניסה לשיחה.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-guide-tracki.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-guide-tracki.mp4)
 
 ### עולם היצורים
 
@@ -1346,7 +1346,7 @@
 
 דירוג חזותי 5/5. הדמות הבולטת והרקע העשיר מתאימים לתמונת קמפיין על עולם היצורים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-world.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-world.webp)
 
 #### מפת העולמות
 
@@ -1356,7 +1356,7 @@
 
 דירוג חזותי 5/5. האיים המאוירים מייצרים מסלול קריא ועשיר בפרטים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-map.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-map.webp)
 
 #### האוסף ובנק הרסיסים
 
@@ -1366,7 +1366,7 @@
 
 דירוג חזותי 5/5. הדמויות מופיעות בצבעים שונים ומאפשרות להמחיש את רעיון האוסף.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-creatures.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-creatures.webp)
 
 ### הישגים
 
@@ -1378,7 +1378,7 @@
 
 דירוג חזותי 5/5. התגים הצבעוניים הופכים התקדמות לימודית לסיפור חזותי.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-overview.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-overview.webp)
 
 #### ספר התגים
 
@@ -1388,7 +1388,7 @@
 
 דירוג חזותי 5/5. האיורים והדרגות מספקים שפה צבעונית לתיאור התמדה והצלחה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-book.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-book.webp)
 
 #### מה נדרש כדי לזכות בתג
 
@@ -1398,7 +1398,7 @@
 
 דירוג חזותי 5/5. סמל ההישג המוגדל מבליט את הקשר בין למידה להתמדה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-badge-detail.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-badge-detail.webp)
 
 #### איך מוצאים את ספר התגים
 
@@ -1408,7 +1408,7 @@
 
 דירוג חזותי 5/5. המעבר מהבית לאוסף הצבעוני מתאים להדרכת תלמידים חדשים.
 
-[קובץ הסרטון](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-guide-badges.mp4)
+[קובץ הסרטון](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-guide-badges.mp4)
 
 ### פרופיל
 
@@ -1420,7 +1420,7 @@
 
 דירוג חזותי 4/5. הכרטיסים מאגדים הישגים בזהות חזותית אחת.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-profile.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-profile.webp)
 
 ### הגדרות
 
@@ -1432,7 +1432,7 @@
 
 דירוג חזותי 4/5. מגוון המראות מסביר התאמה אישית באמצעות רכיבים צבעוניים.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-backgrounds.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-backgrounds.webp)
 
 #### תזכורות וחיבור ליומן
 
@@ -1442,7 +1442,7 @@
 
 דירוג חזותי 3/5. הפריסה מחלקת בבירור בין תזכורות לבין חיבור יומן.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/student/student-mobile-notifications.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/student/student-mobile-notifications.webp)
 
 ### OnQuiz · הדגמה מהאתר
 
@@ -1454,7 +1454,7 @@
 
 דירוג חזותי 5/5. אריחי התשובה הגדולים נקראים היטב גם בהמחשה קטנה למודעה.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/demos/quiz-phone.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/quiz-phone.webp)
 
 ### דו־קרב יצורים · הדגמה מהאתר
 
@@ -1466,7 +1466,7 @@
 
 דירוג חזותי 5/5. הדמויות והזירה הצבעונית ממחישות את אופי המשחק ללא צורך בהסבר ארוך.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/demos/duel-arena.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/duel-arena.webp)
 
 #### סיכום דו־קרב בין יצורים
 
@@ -1476,7 +1476,7 @@
 
 דירוג חזותי 4/5. רצף הסימונים והדמויות הופכים את סיכום המשחק לקריא.
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/demos/duel-results.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/demos/duel-results.webp)
 
 ## טראקי / איורי מותג
 
@@ -1492,7 +1492,7 @@
 
 שימוש בשיווק — פתיחת הדרכה או ברכת הצטרפות
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/tracki/wave.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/wave.webp)
 
 #### טראקי חושב
 
@@ -1504,7 +1504,7 @@
 
 שימוש בשיווק — הצגת שאלה או טיפ למשתמש
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/tracki/thinking.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/thinking.webp)
 
 #### טראקי מקשיב
 
@@ -1516,7 +1516,7 @@
 
 שימוש בשיווק — שקף שמזמין לשאול שאלה
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/tracki/listening.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/listening.webp)
 
 #### טראקי עם כוכב
 
@@ -1528,4 +1528,4 @@
 
 שימוש בשיווק — הישג, יעד או סיום הדרכה
 
-[תמונת המקור](https://orio9876-crypto.github.io/ontrack-media/gallery-2026-12/media/tracki/star.webp)
+[תמונת המקור](https://raw.githubusercontent.com/orio9876-crypto/ontrack-media/main/gallery-2026-12/media/tracki/star.webp)
